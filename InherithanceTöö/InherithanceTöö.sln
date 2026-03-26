@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InherithanceTöö", "InherithanceTöö\InherithanceTöö.csproj", "{FB9C2200-7E81-4837-B3BC-8A38212B444A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassTypes", "ClassTipes\ClassTypes.csproj", "{DE5F10F5-E23D-4F3D-97F8-2EED92F305CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB9C2200-7E81-4837-B3BC-8A38212B444A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB9C2200-7E81-4837-B3BC-8A38212B444A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB9C2200-7E81-4837-B3BC-8A38212B444A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB9C2200-7E81-4837-B3BC-8A38212B444A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE5F10F5-E23D-4F3D-97F8-2EED92F305CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE5F10F5-E23D-4F3D-97F8-2EED92F305CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE5F10F5-E23D-4F3D-97F8-2EED92F305CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE5F10F5-E23D-4F3D-97F8-2EED92F305CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B425FFAC-CF28-4818-8176-6364547DD66E}
+	EndGlobalSection
+EndGlobal
